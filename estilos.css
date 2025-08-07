@@ -1,0 +1,70 @@
+/* Archivo: estilos.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.input-texto {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.boton {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background-color: #2980b9;
+}
+
+#listaTareas {
+  list-style: none;
+  padding: 0;
+}
+
+.tarea {
+  background-color: #ecf0f1;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.tarea.realizada {
+  background-color: #d4edda;
+  text-decoration: line-through;
+  color: #2e7d32;
+}
+
+.btn-accion {
+  margin-left: 10px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 1.2em;
+}
